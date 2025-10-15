@@ -11,3 +11,8 @@
 # Freezed
 - ファクトリーメソッドによって生成するインスタンスを切り替えられるデータ型を簡単に実装してくれる
 - イミュータブルにも対応
+
+# 備忘録
+- compass_appの起動
+ - pubspec.yamlのworkspace行をコメントアウト
+ - freezed_annotationをアップグレード
