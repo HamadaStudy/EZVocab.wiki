@@ -14,5 +14,5 @@
 
 # 備忘録
 - compass_appの起動
- - pubspec.yamlのworkspace行をコメントアウト
- - freezed_annotationをアップグレード
+> - pubspec.yamlのworkspace行をコメントアウト
+> - freezed_annotationをアップグレード
